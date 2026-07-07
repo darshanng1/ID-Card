@@ -1,0 +1,6 @@
+{
+  "name": "ID Card Generator",
+  "description": "Professional ID card generator for Lakshmi Vacuum Technologies and Lakshmi Vacuum Heat Treaters Pvt. Ltd. with branch support, photo/logo uploading, and backside QR codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
